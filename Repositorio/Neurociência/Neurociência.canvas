@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"cd54f1e51501e634","type":"text","text":"Neurociência","x":-15,"y":-370,"width":257,"height":90},
+		{"id":"bede7cee2ccb270e","type":"text","text":"Cérebro","x":37,"y":-205,"width":154,"height":60},
+		{"id":"bd3eeefb55c6e3c6","type":"text","text":"Córtex pré frontal","x":-13,"y":-45,"width":250,"height":60},
+		{"id":"5a0aa799a90e6e83","type":"text","text":"Dopamina","x":28,"y":115,"width":169,"height":60},
+		{"id":"3572a63bd5577640","type":"text","text":"Recompensa","x":-220,"y":295,"width":169,"height":60},
+		{"id":"48e64d1c2ddad60b","type":"text","text":"Psicopatia","x":-1020,"y":-980,"width":187,"height":60},
+		{"id":"8d754f393e43c8a2","type":"text","text":"Maquiavelismo","x":-1019,"y":-779,"width":187,"height":60},
+		{"id":"2867b74002978f55","type":"text","text":"Narcisismo","x":-1018,"y":-880,"width":187,"height":60},
+		{"id":"a09d6f9d15fb9965","type":"text","text":"Sadismo","x":-1018,"y":-680,"width":187,"height":60},
+		{"id":"81a66c9eaed4715b","type":"text","text":"[Tríade sombria da personalidade](TriadeSombria.md)","x":-604,"y":-788,"width":189,"height":78},
+		{"id":"542c5801acfbb0a8","type":"text","text":"Pesonalidade","x":-603,"y":-570,"width":186,"height":60},
+		{"id":"5dcbdda6b3c7cf88","type":"text","text":"Per-suasão ","x":-754,"y":-295,"width":185,"height":60},
+		{"id":"ea0e181903c14309","type":"text","text":"[Comunicação](Comunicação.md)","x":-415,"y":-265,"width":185,"height":60},
+		{"id":"de99d88e74bc9358","type":"text","text":"Manipulação  ","x":-754,"y":-175,"width":185,"height":60}
+	],
+	"edges":[
+		{"id":"b67791ef9e114ff6","fromNode":"cd54f1e51501e634","fromSide":"bottom","toNode":"bede7cee2ccb270e","toSide":"top"},
+		{"id":"0a56c8eb0b34164d","fromNode":"bede7cee2ccb270e","fromSide":"bottom","toNode":"bd3eeefb55c6e3c6","toSide":"top"},
+		{"id":"440a677f6aef3e7f","fromNode":"bd3eeefb55c6e3c6","fromSide":"bottom","toNode":"5a0aa799a90e6e83","toSide":"top"},
+		{"id":"e7d460c6a8c76935","fromNode":"cd54f1e51501e634","fromSide":"left","toNode":"ea0e181903c14309","toSide":"right"},
+		{"id":"06d60b6eba9879df","fromNode":"ea0e181903c14309","fromSide":"left","toNode":"5dcbdda6b3c7cf88","toSide":"right"},
+		{"id":"c4d0072549749c23","fromNode":"ea0e181903c14309","fromSide":"left","toNode":"de99d88e74bc9358","toSide":"right"},
+		{"id":"7ae0899f5c0a3952","fromNode":"cd54f1e51501e634","fromSide":"top","toNode":"542c5801acfbb0a8","toSide":"right"},
+		{"id":"155b647dfddd60e6","fromNode":"81a66c9eaed4715b","fromSide":"left","toNode":"48e64d1c2ddad60b","toSide":"right"},
+		{"id":"9e8dfe89cc6274df","fromNode":"81a66c9eaed4715b","fromSide":"left","toNode":"2867b74002978f55","toSide":"right"},
+		{"id":"095744099b1d2e89","fromNode":"81a66c9eaed4715b","fromSide":"left","toNode":"8d754f393e43c8a2","toSide":"right"},
+		{"id":"4690786c49e6fd64","fromNode":"542c5801acfbb0a8","fromSide":"left","toNode":"a09d6f9d15fb9965","toSide":"right"},
+		{"id":"b4e03c2e5b2b0d1d","fromNode":"542c5801acfbb0a8","fromSide":"top","toNode":"81a66c9eaed4715b","toSide":"bottom"},
+		{"id":"e2ab17184a494046","fromNode":"5a0aa799a90e6e83","fromSide":"bottom","toNode":"3572a63bd5577640","toSide":"top"}
+	]
+}
