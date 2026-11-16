@@ -1,0 +1,114 @@
+/* Ícone de pasta igual em todas as pastas; as cores dos nomes permanecem intactas. */
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder-title-content::before {
+  display: inline-block;
+  margin-inline-end: 0.45em;
+  line-height: 1;
+}
+
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder-title[data-path] .nav-folder-title-content::before,
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder[data-path] > .nav-folder-title .nav-folder-title-content::before {
+  content: "📁";
+}
+
+/* Ícone de anotação para arquivos Markdown no explorador */
+.workspace-leaf-content[data-type="file-explorer"] .nav-file-title[data-path$=".md"] .nav-file-title-content::before {
+  content: "📝";
+  display: inline-block;
+  margin-inline-end: 0.45em;
+  line-height: 1;
+}
+/* Cores no nome e no ícone; sem fundo preenchido nas pastas de primeiro nível */
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder-title[data-path]:not([data-path*="/"]),
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder[data-path]:not([data-path*="/"]) > .nav-folder-title {
+  color: color-mix(in srgb, var(--file-color-color, var(--text-normal)) 62%, var(--text-normal) 38%) !important;
+  font-weight: 600;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder-title[data-path]:not([data-path*="/"]) .nav-folder-title-content,
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder[data-path]:not([data-path*="/"]) > .nav-folder-title .nav-folder-title-content {
+  color: inherit !important;
+  font-weight: 600;
+}
+
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder-title[data-path] .nav-folder-title-content::before,
+.workspace-leaf-content[data-type="file-explorer"] .nav-folder[data-path] > .nav-folder-title .nav-folder-title-content::before {
+  color: inherit;
+}
+/* Layout visual do painel principal */
+.painel-dashboard {
+  --file-line-width: 100%;
+}
+
+.painel-dashboard .metadata-container {
+  display: none;
+}
+
+.painel-dashboard h2 {
+  margin-top: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.painel-dashboard .callout[data-callout="painel-duas-colunas"],
+.painel-dashboard .callout[data-callout="painel-tres-colunas"] {
+  margin: 0.75em 0 1.2em;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.painel-dashboard .callout[data-callout="painel-duas-colunas"] > .callout-title,
+.painel-dashboard .callout[data-callout="painel-tres-colunas"] > .callout-title {
+  display: none;
+}
+
+.painel-dashboard .callout[data-callout="painel-duas-colunas"] > .callout-content,
+.painel-dashboard .callout[data-callout="painel-tres-colunas"] > .callout-content {
+  display: grid;
+  gap: 0.85em;
+  padding: 0;
+}
+
+.painel-dashboard .callout[data-callout="painel-duas-colunas"] > .callout-content {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.painel-dashboard .callout[data-callout="painel-tres-colunas"] > .callout-content {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.painel-dashboard .callout:not([data-callout="painel-duas-colunas"]):not([data-callout="painel-tres-colunas"]) {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  background: var(--background-secondary);
+  box-shadow: var(--shadow-s);
+}
+
+.painel-dashboard .callout .callout-title {
+  font-weight: 700;
+}
+
+.painel-dashboard .callout .callout-content,
+.painel-dashboard .block-language-tasks,
+.painel-dashboard .block-language-dataview {
+  min-width: 0;
+}
+
+.painel-dashboard .block-language-dataview table {
+  width: 100%;
+}
+
+@media (max-width: 1000px) {
+  .painel-dashboard .callout[data-callout="painel-duas-colunas"] > .callout-content,
+  .painel-dashboard .callout[data-callout="painel-tres-colunas"] > .callout-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+

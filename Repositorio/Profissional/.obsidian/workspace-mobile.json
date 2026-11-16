@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "26382a528ae71356",
+    "type": "split",
+    "children": [
+      {
+        "id": "46d6ee4a81d46680",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b92d33bf94ff6f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "07- Templates/Daily Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Daily Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "491e6ebcaf996831",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "27b556e8c305446e",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "2481f92664d459b7",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "9a77bdca45229a67",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "c977a3ab075df682",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0,
+    "pinned": true
+  },
+  "right": {
+    "id": "dd6e73d6898a8ea2",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "e67b722734088fdf",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "1 - Novas Notas/Business Agility.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": false
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "e86db84fc70ce848",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "1 - Novas Notas/Business Agility.md",
+            "linksCollapsed": true,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "7a0f75cdfd1f524c",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "1 - Novas Notas/Scrum.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "98ac552bc56012aa",
+        "type": "leaf",
+        "state": {
+          "type": "calendar",
+          "state": {},
+          "icon": "lucide-ghost",
+          "title": "calendar"
+        }
+      }
+    ],
+    "currentTab": 2
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "link-tree:Link Tree": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-custom-frames:Open Chatgpt": false,
+      "obsidian-custom-frames:Open Google Calendar": false
+    }
+  },
+  "active": "6b92d33bf94ff6f2",
+  "lastOpenFiles": [
+    "1 - Novas Notas/Untitled 1.base",
+    "1 - Novas Notas/Untitled.base",
+    "1 - Novas Notas/Scrum.md",
+    "1 - Novas Notas/Métricas Ágeis.md",
+    "1 - Novas Notas/Lean Ágil.md",
+    "1 - Novas Notas/Ansible.md",
+    "Untitled.canvas",
+    "1 - Novas Notas/Business Agility.md",
+    "4 - Full Notes/Cloud Infraestrutura/Certificações/Az-104/Plano de estudo Az-104.md",
+    "1 - Novas Notas/Azure Backup e Storage e VM.md",
+    "1 - Novas Notas/Aprender a Aprender.md",
+    "1 - Novas Notas/Virtualização.md",
+    "4 - Full Notes/Cloud Infraestrutura/Certificações/Az-104/Az-104.md",
+    "Excalidraw/Drawing 2024-09-22 19.13.13.excalidraw.md",
+    "Excalidraw/Drawing 2024-09-23 17.37.23.excalidraw.md",
+    "Estudos.canvas",
+    "Sem título.canvas",
+    "TopicosAZ104.md",
+    "Simulados.md",
+    "Revisão.md",
+    "TopicosFinops.md",
+    "TopicosAZ140.md",
+    "Notas.md",
+    "tópico.md",
+    "Excalidraw",
+    "Untitled 1.canvas"
+  ]
+}
